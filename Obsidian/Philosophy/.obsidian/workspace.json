@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "4b54bb75eee5ae4a",
+    "type": "split",
+    "children": [
+      {
+        "id": "12408d7e07789a89",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "12f0dff97c2e70cf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Домашнее задание 13/Задание 3/Ответ.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ответ"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1b3b31e0ac478964",
+    "type": "split",
+    "children": [
+      {
+        "id": "1c9574abbc484adb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bba2c50ab4619be8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "9c3b5dec2fdd89f7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "ffc67386118a3480",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 249.6297149658203
+  },
+  "right": {
+    "id": "a2a3d791e31b25c6",
+    "type": "split",
+    "children": [
+      {
+        "id": "9278a905fb1ce562",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "03deafce76b52a8e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Добро пожаловать.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "51095002604d9fb6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Добро пожаловать.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "45ad5f2973c851b8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "57f0c84f48243fb1",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "9dcdd6172379f75f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Добро пожаловать.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "12f0dff97c2e70cf",
+  "lastOpenFiles": [
+    "Домашнее задание 13/Задание 3/Вопрос.md",
+    "Домашнее задание 13/Задание 3/Заметки.md",
+    "Домашнее задание 13/Задание 3/Ответ.md",
+    "Домашнее задание 13/Задание 4/Вопрос.md",
+    "Домашнее задание 13/Задание 2/Вопрос.md",
+    "Домашнее задание 13/Задание 4/Ответ.md",
+    "Домашнее задание 13/Задание 1/Заметки.md",
+    "Домашнее задание 13/Задание 1/Вопрос.md",
+    "Домашнее задание 13/Задание 4/Заметки.md",
+    "Без названия.md",
+    "Без названия 1.md",
+    "Домашнее задание 13/Задание 2/Ответ.md",
+    "Домашнее задание 13/Задание 2/Заметки.md",
+    "Домашнее задание 13/Задание 1/Ответ.md",
+    "Домашнее задание 12/Задание 5/Вопрос.md",
+    "Домашнее задание 13/Задание 4",
+    "Домашнее задание 13/Задание 3",
+    "Домашнее задание 13/Задание 2",
+    "Домашнее задание 13",
+    "Домашнее задание 13/Задание 1",
+    "Домашнее задание 12/Задание 3/Заметки.md",
+    "Домашнее задание 12/Задание 3/Ответ.md",
+    "Домашнее задание 12/Задание 3/Вопрос.md",
+    "Домашнее задание 12/Задание 2/Заметки.md",
+    "Домашнее задание 12/Задание 2/Вопрос.md",
+    "Домашнее задание 12/Задание 1/Вопрос.md",
+    "Домашнее задание 12/Задание 2/Ответ.md",
+    "Домашнее задание 12/Задание 1/Ответ.md",
+    "Домашнее задание 12/Задание 4/Ответ.md",
+    "Домашнее задание 12/Задание 4/Заметки.md",
+    "Домашнее задание 12/Задание 4/Вопрос.md",
+    "Домашнее задание 12/Задание 4",
+    "Домашнее задание 12/Задание 5",
+    "Домашнее задание 12/Задание 3",
+    "Домашнее задание 12/Задание 2",
+    "Домашнее задание 12/Задание 1",
+    "REs/Pasted image 20261022081742.png",
+    "REs/Pasted image 20261022081740.png",
+    "REs/Pasted image 20261022081739.png",
+    "REs/Pasted image 20261022081738.png",
+    "REs/Pasted image 20261022081607.png"
+  ]
+}
